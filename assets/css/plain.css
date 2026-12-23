@@ -1,0 +1,37 @@
+body {
+  margin: 0; background: #fbfaf7; color: #222;
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 17px; line-height: 1.55;
+}
+a { color: #1f4e8c; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+
+/* Home page header */
+header.home { display: flex; gap: 28px; align-items: flex-start; margin-bottom: 28px; }
+header.home img { width: 150px; height: 150px; object-fit: cover; flex: none; }
+h1 { font-size: 30px; font-weight: normal; margin: 0 0 6px; }
+.role { margin: 0 0 12px; line-height: 1.45; }
+.nav { margin: 0; }
+.nav a { margin-right: 18px; }
+
+/* Inner page header */
+header.inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding-bottom: 10px; border-bottom: 1px solid #ccc; margin-bottom: 28px; }
+header.inner .name { font-size: 22px; color: #222; }
+header.inner .nav a:last-child { margin-right: 0; }
+
+h2 { font-size: 21px; font-weight: normal; margin: 36px 0 4px; padding-bottom: 4px; border-bottom: 1px solid #ccc; }
+h3 { font-size: 17px; font-weight: bold; margin: 22px 0 0; }
+
+ul.pubs { list-style: none; margin: 0; padding: 0; }
+ul.pubs li { margin: 14px 0 0; }
+.t { font-weight: bold; }
+.sub { color: #555; }
+.press { font-size: 15px; color: #555; }
+
+@media (max-width: 560px) {
+  .wrap { padding-top: 28px; }
+  header.home { flex-direction: column; gap: 16px; }
+  header.home img { width: 120px; height: 120px; }
+}

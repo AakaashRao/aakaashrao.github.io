@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} - {% endif %}Aakaash Rao</title>
+<meta name="description" content="Aakaash Rao, Assistant Professor of Managerial Economics and Decision Sciences, Kellogg School of Management, Northwestern University.">
+<link rel="stylesheet" href="/assets/css/plain.css">
+</head>
+<body>
+<div class="wrap">
+{% unless page.home %}
+  <header class="inner">
+    <a class="name" href="/">Aakaash Rao</a>
+    <p class="nav">
+      <a href="/">Research</a>
+      <a href="/teaching/">Teaching</a>
+      <a href="/files/rao-cv.pdf">CV</a>
+    </p>
+  </header>
+{% endunless %}
+{{ content }}
+</div>
+</body>
+</html>
